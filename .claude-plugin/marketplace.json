@@ -1,0 +1,8 @@
+{
+  "name": "local-plugins",
+  "version": "1.0.0",
+  "owner": { "name": "Developer" },
+  "plugins": [
+    { "name": "codey-video", "source": "$(pwd)" }
+  ]
+}

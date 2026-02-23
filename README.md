@@ -206,7 +206,7 @@ rm -rf resources/models/*.bin scripts/node_modules
 
 ### Custom Frame Rate
 
-Edit `scripts/extract-frames.ts`, line 42:
+Edit `scripts/extract-frames.ts`, line 60 (the line where `fps=1` is defined).
 ```typescript
 '-vf', 'fps=2'  // Change from fps=1 to fps=2
 ```
