@@ -127,7 +127,7 @@ Available models (English-only `.en` models are faster):
 | `base` | 142 MB | Medium | Good | Multilingual |
 | `small` | 466 MB | Slow | Better | Multilingual, high accuracy |
 
-Models are stored in `resources/models/` and auto-detected in preference order: `base.en`, `base`, `tiny.en`, `tiny`, `small.en`.
+Models are stored in `resources/models/` and auto-detected in preference order: `base.en`, `base`, `tiny.en`, `tiny`, `small.en`, `small`.
 
 ## How It Works
 
@@ -206,7 +206,7 @@ rm -rf resources/models/*.bin scripts/node_modules
 
 ### Custom Frame Rate
 
-Edit `scripts/extract-frames.ts`, line 42:
+Edit `scripts/extract-frames.ts`, line 60 (the line where `fps=1` is defined).
 ```typescript
 '-vf', 'fps=2'  // Change from fps=1 to fps=2
 ```

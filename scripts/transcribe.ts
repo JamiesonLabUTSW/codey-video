@@ -116,7 +116,7 @@ async function getModelPath(): Promise<string> {
   const modelsDir = path.join(skillRootDir, 'resources', 'models');
 
   // Try different model names in order of preference
-  const modelNames = ['base.en.bin', 'base.bin', 'tiny.en.bin', 'tiny.bin', 'small.en.bin'];
+  const modelNames = ['base.en.bin', 'base.bin', 'tiny.en.bin', 'tiny.bin', 'small.en.bin', 'small.bin'];
 
   for (const modelName of modelNames) {
     const modelPath = path.join(modelsDir, modelName);
