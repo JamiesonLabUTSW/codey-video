@@ -164,7 +164,8 @@
 ├── docs
 │   ├── 00-README-Overview.md
 │   ├── 01-Architecture.md
-│   └── 02-Directory-Map.md
+│   ├── 02-Directory-Map.md
+│   └── 08-Release-&-Marketplace.md
 ├── install.sh
 ├── LICENSE
 ├── README.md

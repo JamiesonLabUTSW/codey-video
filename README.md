@@ -127,7 +127,7 @@ Available models (English-only `.en` models are faster):
 | `base` | 142 MB | Medium | Good | Multilingual |
 | `small` | 466 MB | Slow | Better | Multilingual, high accuracy |
 
-Models are stored in `resources/models/` and auto-detected in preference order: `base.en`, `base`, `tiny.en`, `tiny`, `small.en`.
+Models are stored in `resources/models/` and auto-detected in preference order: `base.en`, `base`, `tiny.en`, `tiny`, `small.en`, `small`.
 
 ## How It Works
 

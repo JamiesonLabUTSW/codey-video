@@ -205,7 +205,7 @@ Then test:
 - Supports time input in seconds or MM:SS format
 - **Default model**: `base.en` (good speed/accuracy balance)
 - **Model storage**: `resources/models/` directory (resolved relative to script location)
-- **Model auto-detection**: Searches in preference order: base.en, base, tiny.en, tiny, small.en
+- **Model auto-detection**: Searches in preference order: base.en, base, tiny.en, tiny, small.en, small
 
 ### Model Path Resolution
 
